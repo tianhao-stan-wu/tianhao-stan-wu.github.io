@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: ‘‘What I cannot create, I do not understand.’’ &mdash; Richard P. Feynman
+subtitle: '<em>“What I cannot create, I do not understand.” &mdash; Richard P. Feynman</em>'
 
 profile:
   align: right
@@ -26,12 +26,10 @@ latest_posts:
 ---
 
 <style>
-.profile img {
-  width: 80%;
-}
-</style>
+  .profile img {
+    width: 80%;
+  }
 
-<style>
   .social .contact-icons {
     font-size: 3.5rem;
   }
@@ -39,21 +37,28 @@ latest_posts:
   .social .contact-icons a {
     margin: 0 0.5rem;
   }
+
+  .post-header .desc {
+    font-size: 0.95rem;
+    color: var(--global-text-color-light);
+  }
+
+  .post article strong {
+    font-weight: 500;
+  }
 </style>
 
+
+I am a CS master student at **University of Southern California (USC)**. Previously, I graduated from USC with B.S. in Applied & Computational Mathematics and Computer Engineering & Computer Science.
+
+Recent advances in AI and robotics promise to enable technologies such as self-driving cars and drone swarms. However, ensuring such autonomous systems behave reliably in complex and uncertain environments remains an open challenge. My research interests are at the intersection of formal methods, control theory, and machine learning, with an emphasis on **safe autonomy for multi-agent systems**. I aim to develop learning-enabled methods that are *interpretable, verifiable, and scalable*.
+
 ---
 
-I am a CS master student at University of Southern California. Previously, I graduated from USC with B.S. in Applied & Computational Mathematics and Computer Engineering & Computer Science.
 
-Recent advances in AI and robotics promise to enable technologies such as self-driving cars and drone swarms. However, ensuring these autonomous systems behave reliably in complex and uncertain environments remains an open challenge. My research interests are at the intersection of *formal methods, control theory, and machine learning*, with an emphasis on <span style="font-weight: 500;">safe autonomy for multi-agent systems</span>. I aim to develop learning-enabled methods that are *interpretable, verifiable, and scalable*.
-
----
+Hobbies: [speedcubing](\cubing), basketball
 
 <!-- Fun fact: Besides my favourite Einstein quote, I also love the following claim that, *‘Mathematics is the queen of the sciences, and number-theory the queen of mathematics,’* by the great mathematician Gauss. First read in a number theory textbook, I was not able to taste the beauty of this sentence until watched this wonderful [video](https://www.youtube.com/watch?v=EK32jo7i5LQ&t=138s) by 3 Blue 1 Brown. It's hard to describe how fascinating it is to simply see that "it all just happened", beyond imagination.
 
 --- -->
-
-Hobbies: [speedcubing](\cubing), basketball
-
-
 
