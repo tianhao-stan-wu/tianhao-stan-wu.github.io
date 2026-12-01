@@ -45,7 +45,7 @@ latest_posts:
 
 I am a CS master student at University of Southern California. Previously, I graduated from USC with B.S. in Applied & Computational Mathematics and Computer Engineering & Computer Science.
 
-Recent advances in AI and robotics promose to enable technologies such as self-driving cars and drone swarms. However, ensuring these autonomous systems behave reliably in complex and uncertain environments remains an open challenge. My research interests are at the intersection of *formal methods, control theory, and machine learning*, with an emphasis on <span style="font-weight: 500;">safe autonomy for multi-agent systems</span>. I aim to develop learning-enabled methods that are *interpretable, verifiable, and scalable*.
+Recent advances in AI and robotics promise to enable technologies such as self-driving cars and drone swarms. However, ensuring these autonomous systems behave reliably in complex and uncertain environments remains an open challenge. My research interests are at the intersection of *formal methods, control theory, and machine learning*, with an emphasis on <span style="font-weight: 500;">safe autonomy for multi-agent systems</span>. I aim to develop learning-enabled methods that are *interpretable, verifiable, and scalable*.
 
 ---
 
