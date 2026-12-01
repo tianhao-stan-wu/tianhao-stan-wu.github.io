@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: ‘Education Is Not the Learning of Facts, But the Training of the Mind To Think.’ --- Albert Einstein
+subtitle: ‘‘What I cannot create, I do not understand.’’ &mdash; Richard P. Feynman
 
 profile:
   align: right
@@ -31,9 +31,21 @@ latest_posts:
 }
 </style>
 
-I am currently a master student in Computer Science at University of Southern California (USC). Previously, I received my B.S. degrees in Applied & Computational Mathematics and Computer Science & Computer Engineering from USC. <span style="color:red"> I am actively seeking PhD positions starting in Fall 2027.</span>
+<style>
+  .social .contact-icons {
+    font-size: 3.5rem;
+  }
 
-My research interests are at the intersection of <span style="font-weight: 500;">formal methods, control theory, and machine learning</span>. Specifically, I am interested in developing frameworks that provide formal safety guarantees for autonomous and multi-agent systems.
+  .social .contact-icons a {
+    margin: 0 0.5rem;
+  }
+</style>
+
+---
+
+I am a CS master student at University of Southern California. Previously, I graduated from USC with B.S. in Applied & Computational Mathematics and Computer Engineering & Computer Science.
+
+Recent advances in AI and robotics promose to enable technologies such as self-driving cars and drone swarms. However, ensuring these autonomous systems behave reliably in complex and uncertain environments remains an open challenge. My research interests are at the intersection of *formal methods, control theory, and machine learning*, with an emphasis on <span style="font-weight: 500;">safe autonomy for multi-agent systems</span>. I aim to develop learning-enabled methods that are *interpretable, verifiable, and scalable*.
 
 ---
 
@@ -41,7 +53,7 @@ My research interests are at the intersection of <span style="font-weight: 500;"
 
 --- -->
 
-Hobbies: basketball, [speedcubing](\cubing)
+Hobbies: [speedcubing](\cubing), basketball
 
 
 
