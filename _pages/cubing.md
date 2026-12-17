@@ -9,10 +9,25 @@ nav_order: 4
 
 ## Table of Contents
 ---
+- [Personal Bests](#PB)
 - [Why Cubing](##why-cubing)
 - [Getting Started](#getting-started)
 - [Dive Deeper](#dive-deeper)
-- [Personal Bests](#PB)
+
+
+<br>
+
+## Personal Bests {#PB}
+---
+
+[WCA profile](https://www.worldcubeassociation.org/persons/2018WUTI03): all official competition results
+
+- [2026-06-20 · 2x2 single: 4.42s]({% post_url 2026-06-20-2x2-PB %})
+- [2026-04-26 · 3×3 single: 12.36s]({% post_url 2026-04-26-3x3-PB %})
+- [2026-02-15 · 4x4 single: 53.10s]({% post_url 2026-02-15-4x4-PB %})
+
+[Alg Manager](https://tianhao-stan-wu.github.io/cubing-alg-manager/#/): a database of 3x3 speedcubing algorithms personally used with a simple web interface
+
 
 <br>
 
@@ -71,21 +86,7 @@ Something fun to read if you are into Math, CS or Robotics
 - **[Motion Planning via VLM](https://arxiv.org/abs/2507.05607)** 
 - **[A* with Weighted Convolutional Distance](https://arxiv.org/html/2408.07945)**
 
-<br>
 
-## Personal Bests {#PB}
----
-
-All results: [WCA profile](https://www.worldcubeassociation.org/persons/2018WUTI03)
-
-- [2026-06-20 · 2x2 single: 4.42s]({% post_url 2026-06-20-2x2-PB %})
-- [2026-04-26 · 3×3 single: 12.36s]({% post_url 2026-04-26-3x3-PB %})
-- [2026-02-15 · 4x4 single: 53.10s]({% post_url 2026-02-15-4x4-PB %})
-
-<!-- <br>
-
----
-> *"Life is much like a Rubik's Cube. Among its more than **4.3 × 10<sup>19</sup>** possible configurations are moments of chaos. Sometimes, the faster we twist, the more scrambled it becomes. Yet with every turn, every mistake, and every recovery, we gradually trace a path that is never optimal, but always **unique**."*  -->
 
 
 
